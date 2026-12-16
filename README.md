@@ -221,3 +221,7 @@ Error:
 ```
 
 Validation errors also include an `errors` array with the field name and message for each problem.
+
+## Test results
+
+![Postman results](screenshots/postman-results.png)
